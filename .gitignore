@@ -1,0 +1,65 @@
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+out/
+.expo/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+.venv/
+venv/
+ENV/
+
+# Python testing
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+logs/
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+
+# Python packaging and tooling
+*.egg-info/
+.eggs/
+.tox/
+.nox/
+.wheels/
+pip-wheel-metadata/
+
+# Coverage reports
+coverage.xml
+.coverage.*
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.db

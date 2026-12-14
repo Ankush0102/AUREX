@@ -1,0 +1,31 @@
+
+# Core API
+fastapi
+uvicorn[standard]
+
+# Data validation and configuration
+pydantic
+pydantic-settings
+python-dotenv
+
+# Database
+sqlalchemy
+alembic
+psycopg[binary]
+
+# HTTP client
+httpx
+
+# Testing
+pytest
+pytest-asyncio
+
+# Code quality
+ruff
+
+# Password security
+pwdlib[argon2]
+
+email-validator
+
+PyJWT[crypto]
